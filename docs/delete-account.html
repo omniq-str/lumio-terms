@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exclusão de Conta e Dados — Lumio AI</title>
+  <style>
+    :root {
+      --bg: #060606;
+      --surface: #14141d;
+      --surface-alt: #1a1a24;
+      --border: #2e2e42;
+      --accent: #a78bfa;
+      --accent-dim: #7c3aed33;
+      --text: #e2e2f0;
+      --muted: #9090b0;
+      --warn-bg: #2a1f00;
+      --warn-border: #f59e0b;
+      --warn-text: #fcd34d;
+      --danger: #f87171;
+      --danger-bg: #2a1215;
+      --danger-border: #ef4444;
+      --link: #818cf8;
+      --radius: 10px;
+      --card-radius: 12px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      padding: 0 16px 60px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      padding: 48px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    header .logo {
+      font-size: 13px;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    header h1 {
+      font-size: clamp(22px, 5vw, 30px);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+    }
+    header .meta {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    nav {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+      margin-bottom: 32px;
+      font-size: 13px;
+      display: flex;
+      gap: 8px 20px;
+      flex-wrap: wrap;
+    }
+    nav a { color: var(--link); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 40px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #c4b5fd;
+      margin: 24px 0 10px;
+    }
+    p { margin-bottom: 14px; }
+    strong { color: #fff; }
+    a { color: var(--link); }
+    a:hover { color: var(--accent); }
+    ul, ol { padding-left: 24px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+    code {
+      background: var(--accent-dim);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: .88em;
+      font-family: monospace;
+    }
+    .warn {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 16px 18px;
+      margin: 20px 0;
+      color: var(--warn-text);
+      font-size: 14.5px;
+    }
+    .warn strong { color: var(--warn-text); }
+    .note {
+      background: #12181f;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 13.5px;
+      color: #93c5fd;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 24px;
+      margin: 20px 0;
+    }
+    .badge-pending {
+      display: inline-block;
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      margin-bottom: 14px;
+    }
+    .form-group { margin-bottom: 18px; }
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .form-hint {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 5px;
+      line-height: 1.45;
+    }
+    input[type="email"],
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      background: #0d0d14;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    textarea { min-height: 92px; resize: vertical; }
+    input:disabled,
+    select:disabled,
+    textarea:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      background: #0b0b11;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 18px 0 22px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .checkbox-row input[type="checkbox"] {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--danger-border);
+      flex-shrink: 0;
+    }
+    .checkbox-row label {
+      color: var(--text);
+      font-weight: 400;
+      cursor: not-allowed;
+    }
+    .btn-danger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s, opacity .2s;
+    }
+    .btn-danger:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+    .status-region {
+      margin-top: 14px;
+      font-size: 13.5px;
+      min-height: 1px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14px;
+    }
+    th {
+      background: var(--surface-alt);
+      color: var(--accent);
+      padding: 10px 14px;
+      text-align: left;
+      border: 1px solid var(--border);
+      font-weight: 600;
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #12121b; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px 20px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    footer a { color: var(--link); text-decoration: underline; }
+    @media (max-width: 560px) {
+      .card { padding: 18px; }
+      th, td { padding: 8px 10px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Lumio AI</div>
+  <h1>Exclusão de Conta e Dados</h1>
+  <div class="meta">Desenvolvedor: Leandro Venturini Azevedo (Omniq) &middot; Atualizado em 24 de novembro de 2026</div>
+</header>
+
+<p>Esta página oficial destina-se aos usuários do aplicativo Android <strong>Lumio AI</strong> (categoria Estilo de Vida e Bem-Estar Geral) que desejam solicitar a exclusão permanente da sua conta e dos dados pessoais associados — inclusive após terem desinstalado o aplicativo do dispositivo.</p>
+
+<nav aria-label="Navegação da página">
+  <a href="#s1">Solicitação web</a>
+  <a href="#s2">Excluir no aplicativo</a>
+  <a href="#s3">Solicitação por e-mail</a>
+  <a href="#s4">Dados excluídos e retenção</a>
+</nav>
+
+<div class="warn" role="alert">
+  <p style="margin-bottom: 8px;"><strong>Atenção — Ação Permanente e Irreversível:</strong></p>
+  <ul style="margin-bottom: 0;">
+    <li>A exclusão da conta remove definitivamente seu acesso, histórico local (quando feita no app), personalizações, Ficha Pessoal e eventuais créditos ou saldos vinculados à conta, sem possibilidade de restauração.</li>
+    <li><strong>Assinaturas no Google Play:</strong> excluir sua conta ou desinstalar o Lumio AI <strong>não cancela automaticamente</strong> assinaturas recorrentes ativas. Antes ou após excluir sua conta, cancele eventuais assinaturas diretamente na <strong>Google Play Store &rarr; Pagamentos e assinaturas &rarr; Assinaturas</strong> para evitar novas cobranças.</li>
+  </ul>
+</div>
+
+<hr />
+
+<h2 id="s1">1. Solicitação de Exclusão pela Web</h2>
+
+<div class="card">
+  <span class="badge-pending">Integração web em preparação</span>
+
+  <div class="note">
+    O envio automatizado por este formulário web <strong>ainda está em fase de implementação</strong> e encontra-se temporariamente desabilitado. Enquanto concluímos a integração, utilize a opção imediata <a href="#s2">dentro do próprio aplicativo</a> ou envie sua solicitação pelo <a href="#s3">canal oficial de e-mail</a> abaixo.
+  </div>
+
+  <!-- PONTO DE INTEGRAÇÃO FUTURA (BACKEND / AUTH):
+       1. Conectar o fluxo de verificação de titularidade da conta (ex.: Google OAuth via Supabase Auth
+          ou envio de link mágico/código de confirmação para o e-mail cadastrado no #account-email).
+       2. Após autenticar o titular com JWT válido, enviar requisição POST autenticada para a Edge Function
+          dedicada de exclusão no Supabase (que executa a mesma rotina segura de delete_my_data no servidor).
+       3. Remover os atributos disabled dos controles abaixo e atualizar #deletion-status com a confirmação
+          ou mensagem de erro tratada ao usuário. -->
+  <form id="delete-account-form" action="#" method="post" novalidate data-integration-status="pending">
+    <div class="form-group">
+      <label for="account-email">E-mail da Conta Google vinculada ao Lumio AI</label>
+      <input
+        id="account-email"
+        name="account_email"
+        type="email"
+        autocomplete="email"
+        placeholder="seu-email@gmail.com"
+        required
+        disabled
+      />
+      <span class="form-hint">Informe o mesmo endereço da Conta Google usada no aplicativo para validação de titularidade.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="deletion-scope">Escopo da solicitação</label>
+      <select id="deletion-scope" name="deletion_scope" disabled>
+        <option value="full_account_and_data" selected>Exclusão integral da conta e de todos os dados associados</option>
+      </select>
+      <span class="form-hint">Caso deseje apenas limpar a Memória Persistente ou a Ficha Pessoal sem encerrar a conta, utilize Configurações &rarr; Reiniciar memória dentro do app.</span>
+    </div>
+
+    <div class="form-group">
+      <label for="deletion-notes">Observações adicionais (opcional)</label>
+      <textarea
+        id="deletion-notes"
+        name="deletion_notes"
+        maxlength="500"
+        placeholder="Espaço opcional para detalhes que auxiliem na localização ou validação da sua solicitação."
+        disabled
+      ></textarea>
+    </div>
+
+    <div class="checkbox-row">
+      <input id="confirm-irreversible" name="confirm_irreversible" type="checkbox" required disabled />
+      <label for="confirm-irreversible">
+        Compreendo que a exclusão da conta e dos dados é definitiva, irreversível e que eventuais assinaturas ativas devem ser canceladas separadamente na Google Play Store.
+      </label>
+    </div>
+
+    <button id="btn-submit-deletion" type="submit" class="btn-danger" disabled aria-disabled="true">
+      Solicitar exclusão da conta e dos dados
+    </button>
+
+    <div id="deletion-status" class="status-region" role="status" aria-live="polite"></div>
+  </form>
+</div>
+
+<hr />
+
+<h2 id="s2">2. Como Excluir Imediatamente Dentro do Aplicativo</h2>
+
+<p>Se você ainda possui o Lumio AI instalado em seu aparelho Android, a forma mais rápida e automática é executar a exclusão diretamente no aplicativo:</p>
+
+<ol>
+  <li>Abra o <strong>Lumio AI</strong> e acesse o <strong>Menu</strong> principal.</li>
+  <li>Toque em <strong>Configurações</strong>.</li>
+  <li>Role até a seção de dados e toque em <strong>Excluir todos os dados</strong>.</li>
+  <li>Leia o aviso e toque em <strong>Excluir</strong> para confirmar.</li>
+</ol>
+
+<p>Essa ação apaga <strong>imediatamente</strong> sua conta no servidor (Supabase Auth), os dados vinculados em nuvem, todo o banco local do aparelho, preferências, caches e chaves criptográficas locais.</p>
+
+<div class="note">
+  <strong>Limpeza parcial sem encerrar a conta:</strong> caso queira manter sua conta ativa e apagar apenas a Memória Persistente das conversas e/ou os dados de personalização da Ficha Pessoal utilizados pelos Lumis, acesse <strong>Configurações &rarr; Reiniciar memória</strong> no aplicativo.
+</div>
+
+<hr />
+
+<h2 id="s3">3. Solicitação Alternativa por E-mail (Fora do Aplicativo)</h2>
+
+<p>Se você já desinstalou o Lumio AI e utilizava conta vinculada via <strong>Login com Google</strong>, solicite a exclusão pelos nossos canais oficiais:</p>
+
+<ul>
+  <li><strong>E-mail oficial de privacidade e suporte:</strong> <a href="mailto:suporte.lumioai@gmail.com?subject=Exclus%C3%A3o%20de%20Conta%20e%20Dados%20%E2%80%94%20Lumio%20AI"><code>suporte.lumioai@gmail.com</code></a></li>
+  <li><strong>Assunto sugerido:</strong> <code>Exclusão de Conta e Dados — Lumio AI</code></li>
+  <li><strong>Como validar sua titularidade:</strong> envie o pedido diretamente a partir do endereço de e-mail da <strong>Conta Google</strong> associada ao aplicativo (ou inclua informações que permitam confirmar com segurança que você é o titular da conta).</li>
+</ul>
+
+<h3>Usuários do modo sem conta nominal ("Entrar sem uma conta")</h3>
+<p>No modo convidado, as conversas, o perfil e os relatórios ficam armazenados apenas de forma local e cifrada no próprio dispositivo, vinculados a uma sessão técnica anônima sem nome ou e-mail. Ao desinstalar o Lumio AI ou limpar os dados do app no Android, todos os dados locais são removidos definitivamente do aparelho, não sendo possível identificar remotamente a sessão anônima após a desinstalação. Eventuais metadados operacionais de rede e requisições permanecem sujeitos à eliminação automática em até <strong>30 dias</strong>.</p>
+
+<hr />
+
+<h2 id="s4">4. O que é Excluído, O que Pode Ser Retido e Prazos</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Categoria</th>
+      <th>Tratamento na Exclusão</th>
+      <th>Prazo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Conta e dados em servidor</strong> (autenticação no Supabase Auth, snapshot cifrado da última Ficha Pessoal, caches temporários de recuperação, rotas e reservas)</td>
+      <td>Excluídos permanentemente dos sistemas ativos.</td>
+      <td><strong>Imediato</strong> (pelo app) ou em até <strong>15 dias</strong> após confirmação de titularidade (pedidos por e-mail/web).</td>
+    </tr>
+    <tr>
+      <td><strong>Dados locais no aparelho</strong> (conversas, histórico, favoritos, perfil inicial, Memória Persistente, relatórios locais, preferências, caches, WebView, cópias da área de transferência geradas pelo app e chaves do Android Keystore)</td>
+      <td>Apagados integralmente do dispositivo pela função do aplicativo (ou removidos pelo sistema Android na desinstalação).</td>
+      <td><strong>Imediato</strong>.</td>
+    </tr>
+    <tr>
+      <td><strong>Metadados operacionais e sinal HMAC de rede</strong> (registros de taxa de envio, contadores diários e prevenção de reenvio duplicado)</td>
+      <td>Excluídos automaticamente por rotina programada no servidor.</td>
+      <td>Eliminação automática em até <strong>30 dias</strong>.</td>
+    </tr>
+    <tr>
+      <td><strong>Registro mínimo antiabuso de dispositivo</strong> (hash criptográfico SHA-256 pseudônimo do aparelho, contadores antiabuso/cooldown de 15 dias da Ficha Pessoal e hash de recibo de exclusão — <em>sem conteúdo de conversas e sem ID da conta</em>)</td>
+      <td>Retido por interesse legítimo estrito de prevenção à fraude, proteção contra burla de cotas gratuitas/intervalo de 15 dias e confirmação técnica de exclusão.</td>
+      <td>Mantido pelo período estritamente necessário à finalidade antifraude.</td>
+    </tr>
+    <tr>
+      <td><strong>Denúncias de mensagens, feedbacks e backups técnicos</strong></td>
+      <td>Denúncias/feedbacks já enviados são mantidos apenas pelo prazo necessário à moderação ou obrigação legal; backups automáticos de infraestrutura do provedor seguem rotação técnica automática.</td>
+      <td>Conforme necessidade de segurança/lei ou ciclo de rotação do provedor.</td>
+    </tr>
+  </tbody>
+</table>
+
+<footer>
+  <div class="footer-links">
+    <a href="privacy.html">Política de Privacidade</a>
+    <a href="terms.html">Termos de Uso</a>
+    <a href="index.html">Documentos Legais</a>
+  </div>
+  <p>&copy; 2026 Lumio AI &mdash; Omniq (Leandro Venturini Azevedo, Carmo do Rio Claro &ndash; MG, Brasil). Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

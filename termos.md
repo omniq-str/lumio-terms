@@ -1,242 +1,236 @@
 # TERMOS DE USO E CONDIÇÕES DO SERVIÇO — LUMIO AI
 
-**Última atualização:** 31 de julho de 2026
+**Última atualização:** 24 de novembro de 2026
 
 Seja bem-vindo(a) ao **Lumio AI**.
 
-Estes Termos de Uso e Condições do Serviço ("Termos") regem o acesso e a utilização do aplicativo móvel **Lumio AI** ("Aplicativo", "App" ou "Serviço"), disponibilizado por um desenvolvedor independente ("Lumio AI", "nós" ou "nosso"). As informações de identificação e contato do desenvolvedor estão disponíveis na ficha oficial do Aplicativo na loja de distribuição em que ele foi obtido (por exemplo, na seção "Sobre o desenvolvedor" do Google Play).
+Estes Termos de Uso e Condições do Serviço ("Termos") regem o acesso e a utilização do aplicativo móvel Android **Lumio AI** ("Aplicativo", "App" ou "Serviço"), disponibilizado e operado por **Leandro Venturini Azevedo**, pessoa física, desenvolvedor independente atuando sob o nome de publicação particular **Omniq** (não constituído como pessoa jurídica até a presente data), domiciliado no município de **Carmo do Rio Claro, Estado de Minas Gerais, Brasil** ("Desenvolvedor", "nós" ou "nosso"). Dados cadastrais adicionais do titular poderão ser fornecidos mediante solicitação legítima, comprovação de interesse jurídico ou requisição de autoridade administrativa ou judicial competente, por meio do canal indicado na Cláusula 13.
 
-Ao baixar, instalar, cadastrar-se ou utilizar o Lumio AI, você ("Usuário") declara expressamente que leu, compreendeu e concorda de forma irrestrita com todas as cláusulas e condições estabelecidas neste documento, bem como com a nossa **Política de Privacidade**.
+Ao baixar, instalar, acessar, cadastrar-se ou utilizar o Lumio AI de qualquer maneira, você ("Usuário") declara expressamente que leu, compreendeu e concorda de forma integral e irrestrita com todas as cláusulas e condições estabelecidas nestes Termos, bem como com a nossa **Política de Privacidade**, que integra este instrumento para todos os fins.
 
-Se você não concordar com qualquer disposição destes Termos, você não deve acessar ou utilizar o Aplicativo.
+Se você não concordar com qualquer disposição destes Termos ou da Política de Privacidade, você **não** deve acessar, instalar ou utilizar o Aplicativo.
 
-O Lumio AI está disponível em múltiplos idiomas. Este documento poderá ser traduzido para os demais idiomas suportados pelo Aplicativo para fins de conveniência do Usuário. **Em caso de conflito ou divergência de interpretação entre uma versão traduzida e o idioma original em que este documento foi redigido, prevalecerá o idioma original**, exceto quando a legislação aplicável ao Usuário exigir de forma cogente que a versão traduzida prevaleça.
-
----
-
-## 1. ACEITAÇÃO DOS TERMOS, CAPACIDADE CIVIL E IDADE MÍNIMA
-
-1.1. **Idade Mínima Exigida:** O uso do Lumio AI é estritamente restrito a indivíduos com **18 (dezoito) anos de idade ou mais**, plenamente capazes de exercer os atos da vida civil nos termos da legislação aplicável. Este padrão de 18 anos é adotado de forma uniforme em todas as jurisdições em que o Aplicativo é distribuído, independentemente da maioridade civil local ou de idade mínima de consentimento eventualmente mais permissiva prevista em legislação local.
-
-1.2. **Proibição de Uso por Menores:** O Aplicativo **não foi projetado e não se destina, em nenhuma hipótese, ao uso por crianças ou adolescentes (menores de 18 anos)**, em conformidade com as leis de proteção à infância e à adolescência e com as leis de proteção de dados de menores aplicáveis em cada país. O Lumio AI não busca obter consentimento de responsáveis legais para uso por menores — a política do Aplicativo é a exclusão total desse público, e não o atendimento mediante autorização parental.
-
-1.3. **Declaração de Capacidade:** Ao aceitar estes Termos, você confirma expressamente possuir idade igual ou superior a 18 anos e estar no pleno gozo de suas faculdades mentais para assumir obrigações contratuais. Essa confirmação é feita **por autodeclaração** no momento do cadastro.
-
-1.4. **Verificação Adicional de Idade:** O Lumio AI reserva-se o direito de, a qualquer momento, solicitar comprovação adicional de idade ou adotar mecanismos de aferição etária oferecidos por lojas de aplicativos ou provedores terceirizados de verificação. Caso se apure, por qualquer meio, que uma conta foi criada por um menor de idade, essa conta e todos os dados associados serão excluídos sumariamente e sem aviso prévio, nos termos da Cláusula 10.
+**Idioma de Referência:** Embora o Aplicativo disponha de interface traduzida para múltiplos idiomas, o idioma original e oficial de redação destes Termos é o **Português do Brasil (`pt-BR`)**. Eventuais versões traduzidas poderão ser disponibilizadas para conveniência do Usuário. **Em caso de conflito ou divergência de interpretação entre uma versão traduzida e o texto original em Português do Brasil (`pt-BR`), prevalecerá a versão original em `pt-BR`**, exceto quando a legislação aplicável ao Usuário exigir de forma cogente que a versão traduzida prevaleça.
 
 ---
 
-## 2. NATUREZA DO SERVIÇO E ISENÇÕES CRÍTICAS DE RESPONSABILIDADE
+## 1. ELEGIBILIDADE, CAPACIDADE CIVIL, IDADE MÍNIMA (18+) E RESTRIÇÃO TERRITORIAL
 
-> ⚠️ **AVISO IMPORTANTE DE SAÚDE MENTAL E EMERGÊNCIAS — LEIA COM ATENÇÃO**
+**1.1. Idade Mínima Uniforme (18+):** O acesso e a utilização do Lumio AI são estritamente restritos a pessoas naturais com **18 (dezoito) anos de idade completos ou mais**, em pleno exercício da capacidade civil nos termos da legislação aplicável. Este patamar mínimo de 18 anos aplica-se de forma uniforme em todas as jurisdições em que o Aplicativo é distribuído, independentemente de idade mínima inferior prevista localmente para consentimento digital ou maioridade civil.
 
-2.1. **Ausência de Serviços Médicos ou Psicológicos:** O Lumio AI é uma ferramenta interativa baseada em inteligência artificial generativa, desenvolvida para promover o autoconhecimento, a reflexão pessoal, a organização de pensamentos e o bem-estar emocional. **O Lumio AI NÃO é um serviço de saúde, NÃO presta atendimento de psicologia, psicoterapia ou psiquiatria, NÃO realiza diagnósticos clínicos, NÃO prescreve ou recomenda tratamentos, medicamentos ou intervenções, e NÃO substitui o acompanhamento humano por profissionais de saúde mental habilitados.** Nenhuma interação, funcionalidade ou comunicação do Aplicativo deve ser interpretada como exercício de profissão regulamentada de saúde mental ou como equivalente a uma sessão de terapia, ainda que a experiência tenha sido desenhada para apoiar reflexão emocional de forma estruturada. Por não se tratar de serviço prestado por profissional licenciado, o Lumio AI não está sujeito a, nem cumpre, deveres legais de comunicação a terceiros ou autoridades (como um eventual "dever de alerta") que possam recair sobre profissionais de saúde mental habilitados em determinadas jurisdições.
+**1.2. Exclusão de Público Infantojuvenil:** O Aplicativo **não foi projetado, estruturado ou direcionado, em nenhuma hipótese, ao uso por crianças ou adolescentes (menores de 18 anos)**. O Lumio AI não solicita, não coleta e não aceita autorização de pais ou responsáveis legais para permitir o uso por menores de idade, adotando como regra absoluta a exclusão desse público.
 
-2.2. **Posicionamento de Entidades de Classe:** O Usuário reconhece que conselhos e associações profissionais de psicologia e saúde mental em diversos países vêm publicamente manifestando preocupação com a proliferação de chatbots que ofereçam substitutos automatizados ao cuidado clínico humano. O Lumio AI concorda com essa preocupação e, por isso, se posiciona expressamente como uma ferramenta de autoconhecimento e bem-estar — nunca como um substituto profissional.
+**1.3. Declaração de Capacidade e Aferição Etária Inicial:** Ao aceitar estes Termos e inserir sua data de nascimento no fluxo inicial do Aplicativo, o Usuário declara e garante que possui idade igual ou superior a 18 anos, que forneceu informação verdadeira e que está no pleno gozo de seus direitos civis e faculdades mentais para assumir obrigações contratuais.
 
-2.3. **Indisponibilidade para Situações de Crise ou Emergência:** O Aplicativo **NÃO é um canal de emergência** e **NÃO deve ser utilizado em nenhuma hipótese durante episódios de crise grave, ideação suicida, pensamentos de autolesão ou surtos psicóticos**.
+**1.4. Verificação Adicional e Remoção Sumária:** Em observância às normas de proteção de crianças e adolescentes aplicáveis (incluindo o Estatuto Digital da Criança e do Adolescente — Lei nº 15.211/2025 no Brasil e legislações equivalentes), o Desenvolvedor reserva-se o direito de implementar mecanismos adicionais de aferição ou confirmação etária — inclusive por meio de sinais etários disponibilizados por lojas de aplicativos, sistemas operacionais ou provedores autorizados — e de **suspender ou encerrar sumariamente, sem aviso prévio e sem ônus ou indenização**, qualquer conta ou sessão cuja titularidade por menor de 18 anos seja identificada ou fundada em suspeita razoável. Pais ou responsáveis legais que identifiquem eventual uso indevido por menor podem solicitar a remoção imediata dos dados pelo canal previsto na Cláusula 13.
 
-2.4. **Rede de Apoio de Emergência:** Se você estiver passando por um momento de crise ou de extremo sofrimento emocional, procure ajuda profissional imediata. O diretório internacional gratuito [findahelpline.com](https://findahelpline.com) reúne linhas oficiais de apoio em crise e prevenção ao suicídio para dezenas de países. A título de exemplo: nos Estados Unidos e no Canadá, ligue ou envie mensagem para **988**; no Reino Unido e na Irlanda, ligue para **116 123** (Samaritans); em outros países, consulte o diretório acima para localizar a linha oficial do seu país de residência. Em qualquer caso de risco imediato à vida, procure o número de emergência geral do seu país ou o pronto-socorro/hospital mais próximo.
-
-> *Nota de conformidade: recomendo que a versão do Aplicativo exibida a cada usuário mostre, de forma dinâmica, a linha de apoio correspondente ao seu país/idioma detectado, em vez de depender apenas deste texto genérico — isso é mais eficaz na prática e é o padrão adotado por apps de bem-estar mental sérios.*
-
-2.5. **Sinalização de Risco na Conversa:** O Aplicativo conta com mecanismos dedicados destinados a identificar, nas mensagens trocadas com os Lumis, sinais textuais que indiquem risco iminente de autolesão ou suicídio. Quando esses sinais são identificados, o Usuário é direcionado, de forma proativa e destacada dentro da própria conversa, aos canais de apoio listados na Cláusula 2.4. **Ainda assim, essa funcionalidade é um mecanismo de apoio complementar e não constitui garantia absoluta de detecção de toda e qualquer situação de risco**, e não substitui a busca ativa e imediata por ajuda profissional em caso de crise.
-
-2.6. **Natureza Sintética dos Personagens (Lumis):** Os interlocutores disponibilizados no app — **Yani, Oji, Icarus e Onira**, conhecidos coletivamente como "Lumis" — são representações virtuais estilizadas e algoritmos sintéticos operados por um modelo de linguagem computacional de terceiros. **Nenhuma interação dentro do aplicativo ocorre com seres humanos reais**, e essa natureza sintética é identificada de forma clara e permanente na interface do Aplicativo. Eventuais afirmações feitas por um Lumi durante uma conversa sobre sua própria natureza, papel ou qualificações não têm efeito contratual e não prevalecem, em nenhuma hipótese, sobre o disposto nestes Termos.
-
-2.7. **Avaliação Crítica do Conteúdo:** As respostas geradas pelos Lumis são produzidas por probabilidade computacional, com base em um modelo de linguagem de terceiros que poderá ser substituído a critério do Lumio AI. Embora configuradas para responder com empatia e métodos de reflexão comportamental, elas podem conter imprecisões, alucinações ou interpretações inadequadas. **O Usuário concorda em avaliar todas as interações de forma crítica e responsável e em não tomar decisões médicas, financeiras, legais ou de segurança pessoal com base exclusivamente nas respostas dos Lumis.**
-
-2.8. **Natureza dos Testes de Personalidade:** Os testes de personalidade e demais questionários disponíveis na Ficha Pessoal têm finalidade exclusivamente reflexiva e de personalização da experiência dentro do Aplicativo. Eles **não são instrumentos psicométricos clinicamente validados**, não substituem avaliações psicológicas formais, e seus resultados não devem ser utilizados para fins de autodiagnóstico ou tomada de decisões clínicas.
+**1.5. Elegibilidade Territorial:** O Serviço destina-se exclusivamente aos países e territórios nos quais o Aplicativo esteja oficialmente disponibilizado na Google Play Store. O Lumio AI não é direcionado a jurisdições sujeitas a sanções, embargos comerciais abrangentes ou que imponham obrigatoriedade de armazenamento primário de dados em servidores físicos locais onde o Serviço não mantenha infraestrutura instalada (incluindo, sem limitação, a Federação Russa). O acesso a partir de territórios não suportados ou por meio de ferramentas de contorno geográfico ocorre por conta, risco e responsabilidade exclusivos do Usuário.
 
 ---
 
-## 3. CADASTRO, SEGURANÇA E ACESSO À CONTA
+## 2. NATUREZA DO SERVIÇO (ESTILO DE VIDA E BEM-ESTAR GERAL) E ISENÇÕES CRÍTICAS DE RESPONSABILIDADE
 
-3.1. **Criação de Conta:** Para acessar os recursos do Lumio AI, o Usuário deve criar uma conta utilizando um e-mail válido e uma senha, ou por meio de autenticação social (como Google Sign-In) integradas ao nosso backend seguro mantido via **Supabase**.
+> ⚠️ **AVISO IMPORTANTE — LEIA COM ATENÇÃO**
+>
+> O Lumio AI é uma ferramenta de **Estilo de Vida e Bem-Estar Geral** baseada em inteligência artificial generativa. **Ele NÃO é um serviço de saúde, NÃO presta atendimento médico, clínico, psicológico, psiquiátrico ou psicoterapêutico, NÃO realiza diagnósticos e NÃO deve ser usado em situações de emergência ou crise.**
 
-3.2. **Veracidade das Informações:** O Usuário compromete-se a fornecer informações exatas, atualizadas e verdadeiras no momento do cadastro e na eventual criação da sua "Ficha Pessoal".
+**2.1. Escopo Estrito — Estilo de Vida, Reflexão e Bem-Estar Geral:** O Lumio AI é uma ferramenta interativa baseada em inteligência artificial generativa desenvolvida para conversação livre, reflexão pessoal, organização de ideias, estímulo à criatividade, autoconhecimento cotidiano e bem-estar geral, enquadrando-se exclusivamente na categoria de **Estilo de Vida e Bem-Estar Geral**. O Lumio AI **NÃO** é um aplicativo ou serviço de saúde, **NÃO** é dispositivo médico, **NÃO** presta atendimento médico, clínico, psicológico, psiquiátrico, psicoterapêutico, nutricional, jurídico ou financeiro, **NÃO** realiza diagnósticos, triagens ou avaliações clínicas, **NÃO** prescreve ou recomenda tratamentos, medicamentos ou intervenções, e **NÃO** substitui o acompanhamento por profissionais habilitados em nenhuma área.
 
-3.3. **Responsabilidade pelas Credenciais:** A senha e o controle de acesso à conta são de responsabilidade exclusiva e intransferível do Usuário. Caso identifique qualquer uso não autorizado da sua conta, o Usuário deverá notificar o Lumio AI imediatamente pelos canais indicados na Cláusula 13.
+**2.2. Ausência de Vínculo Profissional e de Dever de Alerta:** Nenhuma interação no Aplicativo estabelece relação profissional-paciente, relação cliente-profissional, sigilo profissional regulamentado ou vínculo assistencial de qualquer natureza. Por não se tratar de serviço prestado por profissional licenciado nem de serviço de saúde ou monitoramento, o Desenvolvedor não realiza acompanhamento clínico contínuo e não assume nem está sujeito a obrigações legais de vigilância, intervenção ou comunicação a terceiros ou autoridades (como eventual "dever de alerta" / *duty to warn*). Qualquer tentativa do Usuário de empregar o Aplicativo para fins clínicos, assistenciais ou profissionais ocorre em violação a estes Termos e por conta e risco exclusivos do Usuário.
 
-3.4. **Proteção Adicional do Dispositivo (Bloqueio por PIN):** O Aplicativo oferece funcionalidade opcional de bloqueio da interface por meio de PIN local configurado pelo Usuário, visando proteger a privacidade do histórico de conversa no dispositivo físico contra terceiros não autorizados. Essa proteção é local e não substitui a segurança da conta em si.
+**2.3. Inadequação para Emergências e Crises:** O Aplicativo **NÃO** é um canal de emergência, serviço de resgate, atendimento de urgência ou resposta a crises. Em qualquer situação de risco imediato à vida, emergência médica, crise aguda ou sofrimento grave, o Usuário deve interromper imediatamente o uso do Aplicativo e buscar os serviços públicos de emergência de seu país ou profissionais habilitados.
+
+**2.4. Mecanismo Informativo Auxiliar (Painel SOS):** O Aplicativo inclui um recurso automatizado e complementar que, diante de determinados padrões textuais detectados na conversa, pode exibir um painel informativo estático contendo números públicos de emergência e apoio de 39 países (com abertura do discador ou aplicativo de SMS do próprio aparelho, sem efetuar chamadas automáticas) e atalho para diretórios públicos internacionais (como `findahelpline.com`). **Esse mecanismo tem natureza estritamente informativa e experimental, não oferece monitoramento humano em tempo real, não garante a detecção de toda e qualquer situação de risco e não cria obrigação de socorro, resgate ou intervenção por parte do Desenvolvedor.**
+
+**2.5. Natureza Sintética e Estilos dos Personagens ("Lumis"):** Os interlocutores virtuais disponíveis no Aplicativo — **Yani, Oji, Icarus e Onira** ("Lumis") — são personagens fictícios e algoritmos sintéticos operados por modelos computacionais de linguagem de terceiros. **Nenhuma interação no Lumio AI ocorre com seres humanos reais**, sendo a natureza artificial das respostas sinalizada na interface do Aplicativo. Cada Lumi possui um estilo conversacional próprio escolhido livremente pelo Usuário — abrangendo perfis mais acolhedores (Yani), pragmáticos (Oji), criativos e metafóricos (Onira) ou francos, diretos e irônicos (Icarus). O Usuário reconhece essa diversidade de estilos antes de iniciar a conversa e concorda que declarações geradas por qualquer Lumi não representam opiniões pessoais do Desenvolvedor, não têm efeito contratual e nunca prevalecem sobre estes Termos.
+
+**2.6. Limitações da Inteligência Artificial e Proibição de Decisões Críticas:** As respostas dos Lumis são geradas de forma probabilística por modelos de linguagem de terceiros (que podem ser selecionados, alterados ou substituídos a critério exclusivo do Desenvolvedor) e podem conter imprecisões factuais, contradições, vieses, interpretações equivocadas ou conteúdo inesperado ("alucinações"). **O Usuário compromete-se a avaliar criticamente todo conteúdo gerado e a NÃO tomar decisões médicas, clínicas, jurídicas, financeiras, trabalhistas ou de segurança pessoal com base nas respostas dos Lumis.**
+
+**2.7. Natureza da "Ficha Pessoal" (Recurso Pro):** Os questionários e objetivos disponíveis na Ficha Pessoal consistem em um instrumento opcional de autorreflexão sobre hábitos cotidianos, percepções de estilo de vida e metas pessoais (composto por 40 afirmações em escala de 0 a 4 e seleção de 1 a 4 objetivos), com a finalidade exclusiva de gerar um relatório reflexivo personalizado e adaptar o tom e o contexto das conversas com os Lumis. **A Ficha Pessoal NÃO é um teste psicométrico, instrumento diagnóstico ou avaliação clínica validada.**
 
 ---
 
-## 4. PLANOS, ASSINATURAS E COBRANÇAS (GOOGLE PLAY BILLING)
+## 3. ACESSO, CONTA, SEGURANÇA LOCAL E RESPONSABILIDADES DO USUÁRIO
 
-O Lumio AI opera sob o modelo *Freemium*, oferecendo funcionalidades gratuitas e recursos pagos mediante assinatura ou pacotes de mensagens extras. **Todas as transações financeiras são processadas exclusivamente através do sistema oficial de pagamentos do Google Play Billing**; o Lumio AI não coleta, processa ou armazena dados de cartão de crédito ou de outros meios de pagamento.
+**3.1. Modalidades de Acesso e Armazenamento Local:** O Usuário pode acessar o Aplicativo por meio de:
+* **(i) Acesso sem conta nominal ("Entrar sem uma conta"):** cria automaticamente uma sessão técnica anônima autenticada no servidor de backend (**Supabase Auth**) para controle de cotas e segurança da operação; ou
+* **(ii) Login com Conta Google (*Google Sign-In*):** recomendado para vincular a identidade autenticada a uma conta Google e **obrigatório** para contratar assinaturas Pro ou pacotes de mensagens no Google Play Billing, permitindo a vinculação e restauração de direitos de compra.
+
+O histórico de conversas, mensagens favoritadas, perfis evolutivos locais e relatórios históricos da Ficha Pessoal são armazenados **exclusivamente no dispositivo do Usuário**, sem sincronização geral do histórico de chats entre diferentes aparelhos e com o backup automático do sistema Android desativado por segurança. **Ao desinstalar o Aplicativo, limpar os dados do aplicativo no sistema ou trocar de dispositivo, o histórico local de conversas será perdido permanentemente.**
+
+**3.2. Veracidade e Guarda das Credenciais:** O Usuário compromete-se a fornecer informações verdadeiras e atualizadas e é integralmente responsável pela segurança do seu aparelho físico e da sua Conta Google vinculada. Qualquer suspeita de acesso não autorizado deve ser comunicada imediatamente pelo canal da Cláusula 13.
+
+**3.3. Bloqueio Local por PIN e Biometria:** O Aplicativo oferece bloqueio opcional da interface por **PIN numérico de 4 dígitos** (derivado e verificado localmente por algoritmo PBKDF2-HMAC-SHA256 com bloqueio temporário progressivo após tentativas incorretas) e desbloqueio opcional por **biometria forte do dispositivo Android** (`BiometricPrompt`, com suporte da permissão `USE_BIOMETRIC`). A proteção por PIN e biometria opera exclusivamente no aparelho: **o Desenvolvedor não coleta dados biométricos, não tem acesso ao PIN e NÃO possui meio técnico para recuperar um PIN esquecido.** Em caso de perda ou esquecimento do PIN, o Usuário precisará limpar os dados do Aplicativo ou reinstalá-lo, assumindo a perda do histórico local armazenado.
+
+**3.4. Dispositivos Modificados (*Root*):** O Aplicativo verifica indicadores locais básicos de comprometimento do sistema operacional (*root*) e pode exibir um alerta recomendando cautela. Caso o Usuário opte por prosseguir em dispositivo modificado ou com *root*, assume integralmente os riscos de redução de segurança das proteções locais do aparelho.
+
+**3.5. Compartilhamento Externo, Voz e Leitura em Áudio:** O Aplicativo oferece funções de cópia e compartilhamento de mensagens dos Lumis para aplicativos externos, bem como entrada opcional de texto por ditado de voz (usando a permissão `RECORD_AUDIO` e o serviço de reconhecimento de voz configurado no aparelho) e leitura em voz alta (*Text-to-Speech* do sistema). Ao copiar ou compartilhar qualquer conteúdo fora do Lumio AI, o texto deixa o ambiente criptografado do Aplicativo sob responsabilidade exclusiva do Usuário. A disponibilidade e a qualidade dos recursos de voz dependem dos motores instalados no sistema Android do Usuário.
+
+---
+
+## 4. PLANOS, COTAS, PACOTES, ASSINATURAS E COBRANÇAS (GOOGLE PLAY BILLING)
+
+O Lumio AI opera sob o modelo *Freemium*. **Todas as transações financeiras, cobranças, renovações e reembolsos na loja são processados exclusivamente pelo Google Play Billing.** O Desenvolvedor não coleta, não processa e não armazena números de cartão de crédito, dados bancários ou credenciais financeiras do Usuário.
+
+**Preços Dinâmicos e Moeda Local:** Os valores vigentes, tributos aplicáveis, conversão cambial e eventuais condições promocionais são **sempre aqueles exibidos dinamicamente na tela de confirmação de compra do Google Play** para o país e a conta do Usuário no momento da contratação. Nenhuma referência histórica ou promocional prevalece sobre o preço apresentado na Google Play Store no ato da confirmação.
 
 ### 4.1. Versão Gratuita (Free)
-* **Acesso Limitado:** O plano gratuito concede ao Usuário o envio de **até 10 (dez) mensagens por dia**, com contagem reiniciada diariamente e sem acúmulo de saldo não utilizado.
-* **Lumis Disponíveis:** Na versão gratuita, o acesso ao chat é restrito aos Lumis **Yani** e **Oji**.
-* **Recursos Adicionais:** Acesso a uma notificação diária com conteúdo reflexivo/motivacional.
+* **Lumi Disponível:** Acesso gratuito às conversas com **Yani**.
+* **Cota de Mensagens:** O plano gratuito concede **12 (doze) mensagens no primeiro dia de acesso do dispositivo** e **10 (dez) mensagens por dia** nos dias subsequentes, com renovação diária às **00:00 UTC**, sem acúmulo de saldo não utilizado entre dias.
+* **Isenção de Cota em Mensagens com Painel SOS:** Respostas geradas com acionamento do painel informativo SOS podem ser isentadas da contagem da cota diária gratuita, sujeitas a um limite técnico antiabuso de até **5 (cinco) isenções por dia UTC**.
+* **Recursos Incluídos:** Memória Persistente local das conversas e notificações locais opcionais de cota/lembretes (Cláusula 11 da Política de Privacidade).
 
-### 4.2. Recursos e Planos Pro (Assinaturas)
-* **Acesso Expandido:** Libera o uso diário ilimitado de mensagens (sujeito à Cláusula 4.7), desbloqueia os Lumis **Icarus** e **Onira**, e ativa a funcionalidade de **Ficha Pessoal (Dossiê)**, descrita e regida também pela Cláusula 8.3 destes Termos quanto ao tratamento de dados sensíveis.
-* **Valores atualmente praticados** (sujeitos a alteração conforme Cláusula 4.5; o valor final e vigente em sua moeda local é sempre aquele exibido na tela de confirmação de compra do Google Play antes da cobrança):
+### 4.2. Assinaturas Lumio Pro (Planos Semanal, Mensal e Anual)
+* **Benefícios Pro:** Mediante assinatura ativa vinculada a uma **Conta Google (obrigatória para contratação)**, o plano Lumio Pro desbloqueia conversas com todos os Lumis (**Yani, Oji, Icarus e Onira**), libera o acesso à **Ficha Pessoal** e amplia o envio de mensagens (uso "ilimitado" para interação pessoal regular, sujeito aos limites técnicos e à política de uso razoável da Cláusula 4.7).
+* **Periodicidade da Ficha Pessoal (Intervalo de 15 Dias):** Por critérios técnicos e de experiência de uso, a geração de uma nova Ficha Pessoal é limitada a **uma vez a cada 15 (quinze) dias corridos**, independentemente da periodicidade da assinatura escolhida (inclusive no plano Semanal). Esse intervalo de 15 dias é controlado no servidor e vinculado ao dispositivo, permanecendo válido mesmo em caso de limpeza seletiva de memória ou exclusão/recriação de conta no mesmo aparelho.
+* **Teste Gratuito (*Free Trial*):** Quando disponibilizado pela Google Play Store (como eventual período experimental gratuito de **3 dias** nos planos Mensal e Anual), o benefício é limitado a **uma única vez por usuário para novos assinantes elegíveis**. **Caso a assinatura não seja cancelada pelo menos 24 (vinte e quatro) horas antes do término do período de teste nas configurações da Google Play Store, a cobrança integral do plano contratado será realizada automaticamente** pelo Google Play de forma recorrente, observados os direitos legais previstos na Cláusula 4.6.
 
-| Plano | Valor de Referência | Cobrança |
-|---|---|---|
-| Semanal | R$ 4,90 (ou equivalente na moeda local) | Semanal, recorrente |
-| Mensal | R$ 19,90 (ou equivalente na moeda local) | Mensal, recorrente |
-| Anual | R$ 175,90 (ou equivalente na moeda local) | Anual, recorrente (equivalente a ~30% de desconto frente ao plano mensal) |
+### 4.3. Pacotes de Mensagens Avulsas (Produtos Consumíveis)
+* **Funcionamento:** O Usuário pode adquirir pacotes avulsos de **20, 40 ou 80 mensagens** via Google Play Billing (requer login com Conta Google), destinados exclusivamente a adicionar saldo de mensagens para conversas com **Yani**.
+* **Escopo e Validade:** A compra de pacotes avulsos **não desbloqueia** os Lumis exclusivos do plano Pro (**Oji, Icarus e Onira**) nem a **Ficha Pessoal**. Os créditos adquiridos não possuem prazo de expiração automática enquanto a conta estiver ativa, ressalvadas a exclusão da conta pelo próprio Usuário (que apaga definitivamente os dados e vínculos da conta) ou a eventual descontinuação do Aplicativo (Cláusula 10.5).
 
-* **Período de Teste Gratuito (Free Trial):** Os planos Mensal e Anual podem incluir um período de avaliação gratuita de **3 (três) dias com mensagens ilimitadas**. **Se o Usuário não cancelar a assinatura no painel do Google Play pelo menos 24 horas antes do término do período de teste, o valor integral do plano escolhido será cobrado automaticamente** na conta do Google associada, dando início ao ciclo de cobrança recorrente.
-
-### 4.3. Pacotes de Mensagens Avulsas (Créditos Não Renováveis)
-O Usuário pode adquirir créditos adicionais de mensagens avulsas para uso dentro do aplicativo, sem a necessidade de aderir a um plano de assinatura:
-
-| Pacote | Valor de Referência |
-|---|---|
-| 20 mensagens | R$ 3,00 (ou equivalente na moeda local) |
-| 40 mensagens | R$ 5,00 (ou equivalente na moeda local) |
-| 80 mensagens | R$ 17,00 (ou equivalente na moeda local) |
-
-> *Nota:* A compra de pacotes de mensagens avulsas **não desbloqueia** os Lumis Pro (Icarus e Onira) nem a Ficha Pessoal. Esses pacotes funcionam estritamente como recarga de mensagens adicionais, são adquiridos como produto avulso (não como assinatura) e não possuem data de expiração, ressalvada a hipótese de descontinuação do Aplicativo tratada na Cláusula 10.5.
-
-### 4.4. Renovação Automática, Cancelamento e Disputas de Pagamento
-* **Renovação:** As assinaturas (Semanal, Mensal e Anual) são renovadas de forma automática e contínua pelo Google Play ao final de cada período de faturamento, a menos que sejam canceladas pelo Usuário.
-* **Como Cancelar:** O Usuário pode cancelar sua assinatura diretamente **de dentro do Aplicativo**, em no máximo dois toques a partir da tela de gerenciamento de assinatura, ou diretamente nas configurações da sua conta do **Google Play Store** (aba *Assinaturas*). O Lumio AI não emprega telas, avisos ou etapas adicionais destinadas a dificultar, obscurecer ou desincentivar o cancelamento.
-* **Efeito do Cancelamento:** Ao cancelar, o Usuário continuará com acesso aos recursos Pro até o fim do período já pago, sem reembolso proporcional do período restante, ressalvado o disposto na Cláusula 4.6.
-* **Disputas de Pagamento:** Em caso de contestação de cobrança (*chargeback*) ou disputa de pagamento aberta diretamente junto ao Google Play ou à operadora do meio de pagamento, o Lumio AI pode suspender preventivamente o acesso aos recursos Pro da conta associada até a resolução da disputa.
+### 4.4. Renovação Automática, Cancelamento, Downgrade e Disputas
+* **Renovação Automática:** As assinaturas Semanal, Mensal e Anual renovam-se automaticamente ao término de cada ciclo de faturamento até que sejam canceladas pelo Usuário.
+* **Como Cancelar:** O cancelamento deve ser efetuado diretamente nas configurações da **Google Play Store → Pagamentos e assinaturas → Assinaturas** (recomenda-se realizar o cancelamento com pelo menos **24 horas de antecedência** ao encerramento do período vigente para evitar a cobrança do ciclo seguinte). Desinstalar o Aplicativo **não** cancela automaticamente a assinatura na Google Play Store.
+* **Efeito do Cancelamento ou Expiração do Pro:** Após o cancelamento, o acesso Pro permanece ativo até o término do período já pago, sem reembolso proporcional pelo tempo restante (ressalvadas as hipóteses legais da Cláusula 4.6). Encerrado o ciclo pago, eventuais conversas anteriores com **Oji, Icarus e Onira** permanecem visíveis localmente no aparelho em **modo somente leitura** (sem possibilidade de envio de novas mensagens até nova assinatura Pro), e relatórios da Ficha Pessoal já gerados continuam acessíveis no histórico local do dispositivo.
+* **Contestações e Estornos (*Chargeback*):** Em caso de contestação de pagamento, *chargeback* ou reversão indevida junto ao Google Play ou à operadora de pagamento, o Desenvolvedor poderá suspender preventivamente o acesso aos recursos Pro ou créditos correspondentes até a resolução definitiva da disputa.
 
 ### 4.5. Alteração de Preços
-Eventuais aumentos no valor de planos de assinatura vigentes serão comunicados aos assinantes ativos com antecedência mínima de 30 (trinta) dias antes de sua aplicação no ciclo de renovação seguinte, por meio de notificação no Aplicativo, no Google Play, e/ou por e-mail cadastrado. O Usuário que não concordar com o novo valor poderá cancelar sua assinatura antes da renovação, sem qualquer penalidade.
+Eventuais reajustes de preço em planos de assinatura vigentes seguirão as regras e fluxos de notificação do Google Play Billing, com comunicação prévia ao assinante (com antecedência mínima de 30 dias antes da cobrança renovada, quando exigido pelas regras da loja ou por lei), assegurando ao Usuário o direito de cancelar a assinatura sem penalidade antes da vigência do novo valor.
 
 ### 4.6. Política de Reembolso e Direito de Desistência
-* **Reembolsos via Google Play:** Solicitações de reembolso, desistência ou divergência de cobrança devem ser direcionadas primariamente ao **Google Play Store**, sujeitando-se às Políticas de Reembolso do Google, já que o Lumio AI não possui acesso direto aos dados de pagamento do Usuário nem controla diretamente o processamento financeiro.
-* **Direito de Desistência:** Dependendo da legislação de proteção ao consumidor do seu país de residência, você pode ter o direito de desistir da contratação dentro de um prazo inicial após a compra (em diversas jurisdições, esse prazo costuma ser de 7 dias corridos para contratos firmados à distância), sem necessidade de justificativa. Onde esse direito existir, ele deve ser exercido solicitando o cancelamento e o reembolso via Google Play; caso esse canal não solucione o pedido dentro do prazo aplicável, o Usuário pode contatar o suporte do Lumio AI (Cláusula 13) para auxiliar na formalização do pedido, sem prejuízo do direito legal em si.
+* **Canal Primário (Google Play):** Todas as solicitações de reembolso e cancelamento com devolução de valores devem ser submetidas primariamente à **Google Play Store**, em conformidade com as Políticas de Reembolso oficiais do Google, visto que o Desenvolvedor não processa diretamente transações financeiras.
+* **Brasil (Código de Defesa do Consumidor — art. 49):** Para consumidores residentes no Brasil, é assegurado o direito de arrependimento no prazo de **7 (sete) dias corridos** a contar da contratação realizada à distância, mediante solicitação via Google Play ou suporte (Cláusula 13).
+* **União Europeia / EEE e Reino Unido:** Consumidores residentes na União Europeia, no Espaço Econômico Europeu ou no Reino Unido contam com o prazo legal de **14 (quatorze) dias** para exercício do direito de desistência, observadas as normas aplicáveis da Diretiva de Direitos do Consumidor (incluindo as regras específicas para conteúdo digital entregue imediatamente mediante consentimento prévio e reconhecimento da perda do direito de desistência, ou serviços digitais contínuos).
+* **Outras Jurisdições:** Aplicam-se os prazos e garantias imperativos previstos na legislação local de defesa do consumidor. Em caso de dificuldade operacional junto à loja para exercício de direito legal válido, o Usuário poderá contatar o suporte em `suporte.lumioai@gmail.com` com o comprovante/ID do pedido do Google Play.
 
-### 4.7. Uso Razoável (Fair Use) em Planos com Mensagens Ilimitadas
-O envio "ilimitado" de mensagens nos planos Pro está sujeito a uma política de uso razoável, destinada exclusivamente a coibir abuso manifesto que gere custos operacionais desproporcionais — como o uso de scripts automatizados, múltiplas contas controladas pela mesma pessoa, ou volumes de mensagens claramente incompatíveis com uso pessoal individual. O Lumio AI reserva-se o direito de aplicar limites técnicos temporários de taxa de envio (*rate limiting*) apenas nesses casos de abuso manifesto, sem que isso configure descumprimento da oferta de mensagens ilimitadas para o uso pessoal normal do Usuário.
-
----
-
-## 5. REGRAS DE CONDUTA E USO ACEITÁVEL
-
-Ao utilizar o Lumio AI, o Usuário concorda expressamente em **NÃO**:
-* Usar o Aplicativo para qualquer finalidade ilegal, ilícita ou contrária à moral e aos bons costumes;
-* Utilizar o Aplicativo como canal de atendimento de emergência ou como substituto de tratamento médico, psicológico ou psiquiátrico necessário;
-* Tentar burlar, descompilar, realizar engenharia reversa, extrair código-fonte ou desacoplar módulos do Aplicativo;
-* Introduzir vírus, trojans, worms, bombas lógicas ou qualquer outro material malicioso no Aplicativo;
-* Injetar prompts maliciosos (*prompt injection*), tentar extrair as instruções internas do sistema (*system prompts*), induzir os Lumis a gerar conteúdo proibido pela Cláusula 6.3, ou explorar vulnerabilidades nas APIs integradas;
-* Usar robôs, spiders, scrapers ou métodos automáticos para coletar dados ou mensagens do Aplicativo, ou para contornar a política de uso razoável da Cláusula 4.7;
-* Compartilhar ou tentar extrair dos Lumis conteúdos que promovam discurso de ódio, violência, discriminação, exploração ou abuso sexual infantil, automutilação, atividades criminosas ou violação de direitos de terceiros;
-* Utilizar o Aplicativo caso tenha menos de 18 anos, nos termos da Cláusula 1.
-
-O descumprimento destas regras pode acarretar a suspensão ou o encerramento imediato da conta, nos termos da Cláusula 10.
-
-O Usuário concorda em isentar, defender e indenizar o Lumio AI, seus desenvolvedores e colaboradores por reclamações, danos, perdas ou despesas razoáveis (incluindo honorários advocatícios) que decorram diretamente do descumprimento destas Regras de Conduta pelo Usuário, ressalvados os casos em que tal responsabilização seja vedada pela legislação de proteção ao consumidor aplicável.
+### 4.7. Política de Uso Razoável (*Fair Use*) e Limites Técnicos
+A oferta de mensagens "ilimitadas" nos planos Lumio Pro destina-se exclusivamente ao uso pessoal, individual e humano em volume compatível com conversas regulares. Para preservar a estabilidade, a segurança e a sustentabilidade técnica do Serviço contra abusos, automações, scripts ou uso comercial indevido, **aplicam-se limites técnicos operacionais no servidor — atualmente fixados em até 500 (quinhentas) mensagens de chat por dia UTC**, além de limites técnicos por minuto e por dia para gerações, resumos automáticos e tentativas de requisição. O uso de múltiplas contas para contornar cotas ou limites, bem como qualquer automação ou compartilhamento de acesso, constitui violação destes Termos e sujeita o Usuário a bloqueio temporário (*rate limiting*), suspensão ou encerramento da conta.
 
 ---
 
-## 6. MODERAÇÃO E SEGURANÇA DO CONTEÚDO GERADO POR IA
+## 5. REGRAS DE CONDUTA, USO ACEITÁVEL E INDENIZAÇÃO PELO USUÁRIO
 
-6.1. **Origem do Conteúdo:** As respostas dos Lumis são geradas automaticamente por um modelo de linguagem de terceiros, sem revisão humana prévia individualizada de cada mensagem. Essa natureza é identificada de forma clara e permanente na interface do Aplicativo.
+**5.1. Condutas Proibidas:** Ao utilizar o Lumio AI, o Usuário concorda expressamente em **NÃO**:
+* Utilizar o Aplicativo para qualquer finalidade ilícita, fraudulenta, difamatória ou contrária à lei aplicável;
+* Utilizar o Aplicativo como canal de emergência ou em substituição a atendimento médico, clínico, psicológico, psiquiátrico, jurídico ou financeiro profissional;
+* Descompilar, realizar engenharia reversa, desmontar, extrair código-fonte, contornar mecanismos de segurança ou interferir nas APIs, chaves, reservas ou controles de cota/cooldown do Aplicativo;
+* Introduzir vírus, malware, código malicioso ou realizar ataques de negação de serviço;
+* Executar *prompt injection*, *jailbreaking* ou qualquer técnica destinada a extrair instruções internas do sistema (*system prompts*), contornar filtros de segurança ou alterar o comportamento previsto dos Lumis;
+* Utilizar robôs, scripts, scrapers ou automações para interagir com os Lumis, coletar dados ou contornar limites de uso razoável;
+* Submeter blocos de código de programação para utilizar o Aplicativo como assistente técnico de desenvolvimento de software (sujeito a detecção e bloqueio automático pelo Aplicativo);
+* Solicitar, gerar ou tentar extrair conteúdos envolvendo abuso ou exploração sexual de menores (CSAM), discurso de ódio, discriminação ilegal, incentivo à violência, autolesão, suicídio, terrorismo ou atividades criminosas;
+* Inserir ou compartilhar dados pessoais ou sensíveis de terceiros sem base legal ou autorização, bem como segredos comerciais, dados bancários ou informações altamente sigilosas;
+* Utilizar o Aplicativo tendo idade inferior a 18 anos.
 
-6.2. **Denúncia de Conteúdo Inadequado:** O Aplicativo disponibiliza, em cada mensagem recebida de um Lumi, uma funcionalidade para o Usuário **reportar ou sinalizar** aquela resposta específica caso a considere ofensiva, prejudicial, discriminatória ou inadequada. Reportes recebidos são utilizados para aprimorar os sistemas de filtragem, moderação e os prompts de instrução dos Lumis. Não há prazo mínimo garantido de análise ou resposta individualizada a cada denúncia, ainda que o Lumio AI se comprometa a revisar periodicamente os reportes recebidos.
+**5.2. Consequências:** O descumprimento de qualquer item desta Cláusula poderá acarretar bloqueio imediato de funcionalidades, suspensão temporária ou encerramento definitivo da conta e do acesso ao Aplicativo, sem prejuízo das medidas legais cabíveis.
 
-6.3. **Restrições de Conteúdo:** Os Lumis são configurados para não gerar, e o Usuário não deve tentar induzi-los a gerar: conteúdo que explore ou abuse de crianças e adolescentes; discurso de ódio ou incitação à violência; instruções para atividades ilegais; conteúdo sexual explícito; ou afirmações que se apresentem como diagnóstico clínico definitivo. Caso, ainda assim, uma resposta viole essas diretrizes, o Usuário deve utilizar a funcionalidade de denúncia descrita na Cláusula 6.2.
+**5.3. Indenização pelo Usuário (*Indemnification*):** Na máxima extensão permitida pela legislação aplicável, o Usuário concorda em defender, isentar e indenizar **Leandro Venturini Azevedo (Omniq)** contra quaisquer reclamações de terceiros, ações, perdas, responsabilidades, multas, danos e despesas razoáveis (incluindo custas processuais e honorários advocatícios) decorrentes direta ou indiretamente: (i) do descumprimento destes Termos ou da Política de Privacidade pelo Usuário; (ii) da violação de leis ou direitos de terceiros pelo Usuário; ou (iii) do conteúdo inserido ou compartilhado externamente pelo Usuário. Esta cláusula não se aplica na medida em que tal responsabilização seja vedada por norma cogente de defesa do consumidor aplicável.
 
-6.4. **Tentativas de Manipulação:** Tentativas deliberadas de contornar essas restrições (*jailbreaking*) configuram violação das Regras de Conduta (Cláusula 5) e podem levar à suspensão da conta.
+---
+
+## 6. MODERAÇÃO, SEGURANÇA DO CONTEÚDO GERADO POR IA, DENÚNCIAS E FEEDBACK
+
+**6.1. Geração Automatizada:** As respostas dos Lumis e os relatórios da Ficha Pessoal são gerados automaticamente por inteligência artificial de terceiros, sem revisão humana prévia individualizada.
+
+**6.2. Denúncia de Mensagens e Envio de Feedback:** Em cada resposta dos Lumis, o Usuário dispõe da opção **Reportar** para sinalizar conteúdo ofensivo, inadequado ou preocupante (selecionando um motivo e enviando opcionalmente detalhes adicionais junto a um trecho limitado da mensagem). Adicionalmente, o menu Configurações oferece a funcionalidade **Fornecer feedback** para comentários e sugestões gerais sobre o Aplicativo. Esses envios são encaminhados à equipe de suporte por meio de infraestrutura segura de e-mail transacional (**Resend**) com identificador pseudônimo e idioma, sendo utilizados exclusivamente para análise de segurança, moderação e aprimoramento do Serviço. Não há garantia de resposta individualizada ou prazo fixo de retorno para denúncias e feedbacks.
+
+**6.3. Restrições de Segurança:** Os Lumis são instruídos e configurados para recusar a geração de conteúdo que explore ou abuse de menores, promova discurso de ódio ou violência, forneça instruções ilegais, apresente conteúdo sexual explícito ou formule diagnósticos clínicos/médicos definitivos. Caso ocorra qualquer falha pontual na filtragem probabilística do modelo, o Usuário deve reportar a mensagem imediatamente.
+
+**6.4. Tentativas de Manipulação:** Tentativas deliberadas de contornar ou burlar as barreiras de segurança (*jailbreaking*) constituem violação grave destes Termos.
 
 ---
 
 ## 7. PROPRIEDADE INTELECTUAL
 
-7.1. **Titularidade do Aplicativo:** Todo o código-fonte, arquitetura de software, design de interface, elementos gráficos (incluindo o ícone e a identidade visual em estilo *glassmorphism*), marcas, logotipos, slogans, conteúdos em texto, nomes dos Lumis (Yani, Oji, Icarus, Onira) e prompts de instrução do sistema são de propriedade intelectual exclusiva do desenvolvedor do **Lumio AI** e protegidos pelas leis de direitos autorais e propriedade industrial aplicáveis.
+**7.1. Titularidade Exclusiva:** Todo o código-fonte, arquitetura de software, design e fluxos proprietários de interface, elementos gráficos originais, ilustrações, ícones, animações, textos originais, marcas, nomes comerciais, nomes e personalidades dos personagens (**Lumio AI, Omniq, Yani, Oji, Icarus e Onira**) e *prompts* e fluxos do sistema são de propriedade intelectual exclusiva de **Leandro Venturini Azevedo (Omniq)** ou de seus respectivos licenciantes, protegidos pelas leis brasileiras e tratados internacionais de direitos autorais e propriedade industrial.
 
-7.2. **Licença de Uso Concedida:** O Lumio AI concede ao Usuário uma licença pessoal, revogável, não exclusiva, intransferível e limitada para baixar, instalar e utilizar o Aplicativo em seu dispositivo móvel estritamente para uso pessoal e não comercial.
+**7.2. Licença Limitada ao Usuário:** Concede-se ao Usuário uma licença pessoal, limitada, revogável, não exclusiva, intransferível e não sublicenciável para instalar e utilizar o Aplicativo em dispositivo Android compatível estritamente para fins pessoais e não comerciais.
 
-7.3. **Conteúdo Inserido pelo Usuário:** O Usuário mantém titularidade sobre as informações que insere no Aplicativo (mensagens, respostas de testes de personalidade, dados da Ficha Pessoal). Ao utilizá-lo, o Usuário concede ao Lumio AI uma licença limitada, não exclusiva, para processar esse conteúdo estritamente com a finalidade de operar o Serviço (incluindo geração do dossiê e da memória persistente descritos na Cláusula 8.3), nos termos da Política de Privacidade.
+**7.3. Conteúdo do Usuário:** O Usuário mantém a titularidade sobre os textos, mensagens e respostas que insere no Aplicativo, concedendo ao Desenvolvedor uma licença mundial, limitada, não exclusiva e revogável (mediante exclusão dos dados) apenas na extensão técnica necessária para operar o Serviço, transmitir as requisições aos provedores de infraestrutura e IA, gerar relatórios/dossiês e manter a Memória Persistente local, conforme detalhado na Política de Privacidade.
 
-7.4. **Originalidade do Conteúdo Gerado:** Por se tratar de conteúdo produzido por um modelo de linguagem, o Lumio AI não garante a originalidade ou o ineditismo das respostas dos Lumis, que podem eventualmente coincidir, no todo ou em parte, com conteúdos de terceiros preexistentes. O Usuário assume o risco de eventual uso público, fora do Aplicativo, de conteúdo gerado pelos Lumis.
-
----
-
-## 8. PRIVACIDADE E PROTEÇÃO DE DADOS
-
-8.1. **Criptografia e Armazenamento Local:** As conversas e dados armazenados localmente no dispositivo móvel do Usuário utilizam criptografia forte (**AES-GCM**) via **Android Keystore**, de modo que apenas o aplicativo no dispositivo autorizado consiga descriptografar o banco de dados local (Room).
-
-8.2. **Processamento por Provedores Terceirizados e Transferência Internacional:** Para viabilizar a geração de respostas sintéticas, as mensagens do Usuário são enviadas de forma cifrada em trânsito (protocolo HTTPS/TLS) para processamento por um provedor terceirizado de infraestrutura de inteligência artificial, cujos servidores de processamento podem estar localizados fora do país de residência do Usuário. **O Usuário reconhece e consente expressamente com essa eventual transferência internacional de dados**, ciente de que o país de destino pode não possuir grau de proteção de dados reconhecido como equivalente ao do seu país de residência. As credenciais de conta e dados de sincronização são mantidos no banco de dados **Supabase**.
-
-8.3. **Dados Sensíveis, Ficha Pessoal e Memória Persistente:**
-(a) A Ficha Pessoal e os testes de personalidade (recurso Pro) envolvem a coleta ativa e voluntária de dados pessoais que, dependendo da legislação aplicável, podem ser classificados como **dados sensíveis** (incluindo, potencialmente, dados sobre saúde mental e estado psicológico). O tratamento desses dados depende de **consentimento específico e destacado**, apartado da aceitação geral destes Termos, coletado no momento em que o Usuário opta por preencher a Ficha Pessoal — um padrão de consentimento reforçado, exigido por diversas leis de proteção de dados ao redor do mundo para dados dessa natureza. Esses dados são processados por IA para gerar um dossiê utilizado exclusivamente para personalizar as interações com os Lumis, e não são utilizados para nenhuma outra finalidade sem novo consentimento específico.
-(b) Independentemente do plano contratado, os Lumis também podem reter, de forma automatizada, informações que o próprio Usuário compartilhe espontaneamente ao longo das conversas ("Memória Persistente"), com a finalidade exclusiva de dar continuidade e coerência às interações futuras. Caso essas informações incluam categorias sensíveis de dados, aplica-se o mesmo padrão de proteção referido no item (a). O Usuário pode, a qualquer momento, solicitar a visualização, a correção ou a exclusão de itens específicos da Memória Persistente, ou solicitar sua redefinição completa, pelos canais indicados na Cláusula 13 ou diretamente nas configurações do Aplicativo, quando disponível.
-
-8.4. **Direitos Sobre os Seus Dados:** Dependendo da legislação de proteção de dados aplicável ao seu país de residência, você pode ter o direito de, mediante solicitação: confirmar a existência de tratamento; acessar seus dados; corrigir dados incompletos, inexatos ou desatualizados; solicitar a anonimização, o bloqueio ou a eliminação de dados desnecessários; solicitar a portabilidade dos seus dados; solicitar a eliminação dos dados tratados com base em consentimento; obter informações sobre com quem seus dados foram compartilhados; e revogar o consentimento a qualquer momento. Esses pedidos podem ser feitos pelos canais indicados na Cláusula 13.
-
-8.5. **Marco Regulatório:** O tratamento de dados pessoais no Lumio AI busca observar os princípios amplamente reconhecidos pelas leis de proteção de dados ao redor do mundo — como transparência, finalidade específica, necessidade e segurança —, incluindo, conforme a jurisdição do Usuário, arcabouços como o GDPR (União Europeia/Reino Unido), a LGPD (Brasil), a CCPA (Califórnia/EUA), a PIPEDA (Canadá) e legislações equivalentes em outros países.
-
-8.6. **Contato de Privacidade:** Dúvidas ou solicitações relativas ao tratamento de dados pessoais podem ser dirigidas pelo e-mail indicado na Cláusula 13. Quando a legislação aplicável exigir a designação formal de um responsável pela proteção de dados (por exemplo, um "Encarregado" sob a LGPD ou um "Data Protection Officer" sob o GDPR), o Lumio AI fará essa designação e divulgará o contato correspondente.
-
-8.7. Para mais detalhes sobre a coleta, retenção e exclusão de dados, consulte a nossa **Política de Privacidade**, disponível no aplicativo e na ficha da loja do Google Play.
+**7.4. Ausência de Garantia de Originalidade:** Respostas geradas por modelos de linguagem podem não ser únicas ou originais e podem eventualmente coincidir com conteúdos produzidos para outros usuários ou preexistentes em bases públicas. O Usuário assume integralmente o risco de qualquer divulgação, reprodução ou uso externo do conteúdo gerado pelos Lumis.
 
 ---
 
-## 9. LIMITAÇÃO DE RESPONSABILIDADE E GARANTIAS
+## 8. PRIVACIDADE, MEMÓRIA PERSISTENTE E PROTEÇÃO DE DADOS
 
-9.1. **Fornecimento "Como Está" (*As Is*):** O Lumio AI é fornecido "no estado em que se encontra" e "conforme a disponibilidade", sem garantias implícitas ou explícitas de adequação a uma finalidade específica, infalibilidade ou operação ininterrupta.
+**8.1. Regência pela Política de Privacidade:** O tratamento de dados pessoais realizado pelo Lumio AI é detalhado integralmente na nossa **Política de Privacidade**, que faz parte indissociável destes Termos.
 
-9.2. **Indisponibilidade de Redes e APIs:** O Lumio AI não se responsabiliza por falhas de conexão à internet, oscilações na rede de telefonia móvel, instabilidades nos servidores de API de terceiros (como o provedor do modelo de linguagem ou o Supabase) ou falhas no sistema operacional Android.
+**8.2. Criptografia Local e Processamento em Terceiros:** Os dados armazenados localmente no dispositivo são protegidos em repouso por criptografia forte (**AES-256-GCM** com chaves protegidas via **Android Keystore**) e excluídos de backups automáticos em nuvem do sistema. Para o funcionamento do Aplicativo, dados necessários ao processamento trafegam cifrados via **HTTPS/TLS** para nossa infraestrutura de backend (**Supabase**), para provedores terceirizados de modelos de linguagem (inteligência artificial generativa) — cujos servidores podem estar situados fora do país de residência do Usuário — e, no caso de denúncias ou feedbacks enviados voluntariamente, para o provedor de e-mail transacional (**Resend**).
 
-9.3. **Danos Indiretos:** Nos limites permitidos pela legislação aplicável, o Lumio AI, seus criadores, desenvolvedores ou colaboradores não serão responsáveis por danos indiretos, incidentais ou emergentes resultantes de:
-* Decisões pessoais, emocionais ou financeiras tomadas pelo Usuário com base nas interações com os Lumis, em desacordo com o aviso da Cláusula 2.7;
-* Uso do Aplicativo em situação de crise ou emergência, em desacordo com as isenções das Cláusulas 2.3 e 2.4;
-* Acesso não autorizado de terceiros ao dispositivo do Usuário por falta de guarda do aparelho ou do PIN local.
-
-9.4. **Limite de Responsabilidade:** Na máxima medida permitida pela legislação aplicável, a responsabilidade total do Lumio AI perante o Usuário por quaisquer danos diretos comprovadamente decorrentes do Serviço, somados, não excederá o maior valor entre: (i) o total efetivamente pago pelo Usuário ao Lumio AI nos 12 (doze) meses anteriores ao evento que originou a reclamação; ou (ii) o valor de uma mensalidade do plano de assinatura mais econômico então vigente, caso o Usuário não tenha realizado nenhum pagamento ao Lumio AI.
-
-Nada nesta Cláusula 9 exclui ou limita responsabilidades que não possam ser legalmente excluídas ou limitadas perante o consumidor pela legislação aplicável em sua jurisdição.
+**8.3. Memória Persistente e Ficha Pessoal:**
+* **(a) Memória Persistente (Free e Pro):** Para dar continuidade e coerência às interações, o Aplicativo gera automaticamente resumos contextuais locais por conversa e um perfil evolutivo local por Lumi a partir do que o Usuário compartilha espontaneamente. A exclusão de uma conversa individual no Histórico apaga os registros daquela conversa no dispositivo, mas não apaga automaticamente os aprendizados já consolidados no perfil evolutivo da Memória Persistente.
+* **(b) Ficha Pessoal (Pro):** O preenchimento da Ficha Pessoal depende de ação voluntária e consentimento específico do Usuário. Os resultados e o último estado cifrado da Ficha Pessoal são processados para gerar o relatório exibido ao Usuário e personalizar os Lumis, mantendo-se uma cópia cifrada vinculada à conta no servidor para viabilizar comparações evolutivas e restauração da última ficha.
+* **(c) Controle Direto pelo Usuário:** O Usuário pode, a qualquer momento e sem custos adicionais, apagar seletivamente a Memória Persistente das conversas e/ou os dados de personalização da Ficha Pessoal diretamente em **Configurações → Reiniciar memória**, bem como apagar integralmente sua conta e todos os dados locais e remotos associados (incluindo exclusão fora do aplicativo após desinstalação, conforme detalhado na Política de Privacidade).
+* **(d) Cautela no Compartilhamento de Informações:** Recomenda-se expressamente que o Usuário não insira segredos profissionais ou bancários, documentos oficiais, dados identificáveis de terceiros ou prontuários e informações clínicas sigilosas nas conversas ou na Ficha Pessoal.
 
 ---
 
-## 10. MODIFICAÇÕES DOS TERMOS E ALTERAÇÕES NO APLICATIVO
+## 9. ISENÇÃO DE GARANTIAS E LIMITAÇÃO DE RESPONSABILIDADE
 
-10.1. **Atualização destes Termos:** O Lumio AI reserva-se o direito de alterar, modificar ou atualizar estes Termos a qualquer momento para refletir mudanças legislativas, atualizações técnicas ou ajustes no modelo de negócios.
+**9.1. Fornecimento "No Estado em que se Encontra" (*As Is*):** Na máxima extensão permitida pela lei aplicável, o Lumio AI é fornecido "no estado em que se encontra" (*as is*) e "conforme a disponibilidade" (*as available*), sem garantias de qualquer natureza — expressas, implícitas ou estatutárias — quanto à disponibilidade contínua, ausência de erros, precisão das respostas geradas por IA, adequação a uma finalidade específica ou resultados subjetivos esperados pelo Usuário.
 
-10.2. **Notificação de Mudanças:** Alterações significativas serão refletidas na data no topo deste documento, e o Usuário poderá ser notificado por meio do próprio Aplicativo. O uso continuado do Lumio AI após a publicação das alterações constitui aceitação tácita dos novos Termos.
+**9.2. Isenção por Serviços e Infraestruturas de Terceiros:** O Desenvolvedor não se responsabiliza por indisponibilidades, latências, falhas de entrega, alterações de políticas ou interrupções decorrentes de operadoras de internet ou telefonia, sistema operacional Android, Google Play Store / Billing / Google Sign-In, motores de voz do dispositivo, provedores de nuvem/backend, provedores terceirizados de modelos de linguagem ou serviços de e-mail transacional.
 
-10.3. **Alterações em Funcionalidades:** Recursos gratuitos e pagos poderão ser ajustados, reformulados ou descontinuados para manter a viabilidade operacional do Serviço, sempre respeitando os direitos já adquiridos por assinantes ativos até o fim do período pago vigente.
+**9.3. Exclusão de Danos Indiretos e Riscos do Usuário:** Nos limites máximos permitidos pela legislação aplicável, **Leandro Venturini Azevedo (Omniq)** não será responsável por danos indiretos, incidentais, consequenciais, punitivos, lucros cessantes ou perda de dados decorrentes de:
+* Decisões pessoais, profissionais, financeiras, médicas ou de qualquer outra natureza tomadas com base em interações com os Lumis, em violação à Cláusula 2.6;
+* Utilização do Aplicativo em situações de emergência ou crise, em violação às Cláusulas 2.3 e 2.4;
+* Expectativas subjetivas sobre a personalidade ou o estilo conversacional dos Lumis (incluindo respostas diretas ou irônicas);
+* Perda de histórico ou dados armazenados localmente causada por desinstalação do app, limpeza de dados do sistema, troca, perda, furto ou dano ao dispositivo, esquecimento do PIN local ou uso em aparelho modificado (*root*);
+* Acesso de terceiros ao aparelho por negligência na guarda do dispositivo, do PIN, da biometria ou da Conta Google;
+* Divulgação ou compartilhamento externo de conteúdos do Aplicativo realizado pelo próprio Usuário.
 
-10.4. **Rescisão e Exclusão Definitiva da Conta**
+**9.4. Teto Global de Responsabilidade:** Na máxima medida permitida pela lei aplicável, caso venha a ser reconhecida qualquer responsabilidade direta do Desenvolvedor por danos comprovadamente decorrentes do Serviço, a responsabilidade total e agregada não excederá o maior valor entre: **(i) o montante total efetivamente pago pelo Usuário pelo uso do Aplicativo nos 12 (doze) meses imediatamente anteriores ao evento que originou a reclamação**; ou **(ii) o valor equivalente a 1 (uma) mensalidade do plano Lumio Pro mensal vigente à época do evento**, caso o Usuário utilize apenas a versão gratuita.
 
-10.4.1. **Encerramento pelo Usuário:** O Usuário pode interromper o uso do Lumio AI a qualquer momento. A exclusão definitiva da conta e de todo o histórico de conversas/dados associados pode ser executada diretamente nas configurações do aplicativo.
+**9.5. Preservação de Direitos Cogentes:** Nenhuma disposição desta Cláusula 9 exclui ou limita responsabilidade por dolo ou culpa grave quando tal exclusão for vedada por lei, nem afasta direitos imperativos assegurados ao consumidor pelas normas de ordem pública do seu país de residência.
 
-10.4.2. **Encerramento pelo Lumio AI:** O Lumio AI reserva-se o direito de suspender ou cancelar o acesso do Usuário, sem aviso prévio, caso seja constatada violação de qualquer cláusula destes Termos, tentativa de fraude no sistema de faturamento, uso por menor de idade, ou uso indevido da infraestrutura técnica.
+---
 
-10.5. **Descontinuação do Serviço:** O Lumio AI pode, a seu critério, descontinuar o Aplicativo como um todo, mediante aviso prévio razoável (buscando-se, sempre que operacionalmente viável, ao menos 30 dias de antecedência), publicado no próprio Aplicativo, no Google Play e/ou por e-mail cadastrado. Em caso de descontinuação, assinantes ativos e titulares de pacotes de mensagens não utilizados poderão ter direito a reembolso proporcional, observados os limites operacionais do canal de pagamento (Google Play).
+## 10. MODIFICAÇÕES, SUSPENSÃO, ENCERRAMENTO E DESCONTINUAÇÃO DO SERVIÇO
+
+**10.1. Atualização dos Termos:** O Desenvolvedor poderá atualizar estes Termos periodicamente para refletir mudanças legais, regulatórias, técnicas ou operacionais.
+
+**10.2. Comunicação e Aceite de Alterações:** A data no topo do documento indicará a versão vigente. Alterações relevantes serão comunicadas no Aplicativo antes ou no momento de sua entrada em vigor. Quando uma modificação alterar de forma substancial direitos, condições financeiras ou exigir novo consentimento por força de lei aplicável, será solicitada confirmação expressa do Usuário ou assegurado o direito de cancelar a assinatura e excluir a conta sem penalidade antes da vigência das novas regras.
+
+**10.3. Ajustes em Funcionalidades:** Recursos gratuitos e pagos, cotas operacionais ou personagens poderão ser aprimorados, ajustados ou substituídos para manter a segurança, qualidade e viabilidade técnica do Serviço, preservando-se os direitos adquiridos por assinantes ativos durante o ciclo já pago.
+
+**10.4. Rescisão e Exclusão Definitiva**
+* **10.4.1. Encerramento pelo Usuário:** O Usuário pode deixar de utilizar o Aplicativo a qualquer tempo e executar a exclusão definitiva de sua conta e dados diretamente em **Configurações → Excluir todos os dados** (lembrando-se de cancelar previamente eventual assinatura recorrente na Google Play Store). Também é possível solicitar a exclusão após a desinstalação conforme a Política de Privacidade.
+* **10.4.2. Suspensão ou Encerramento pelo Desenvolvedor:** O Desenvolvedor reserva-se o direito de suspender ou encerrar o acesso de qualquer Usuário, imediatamente e sem aviso prévio, em caso de violação destes Termos, fraude, contestação abusiva de cobrança, uso por menor de 18 anos, uso automatizado ou ataque à infraestrutura.
+
+**10.5. Descontinuação do Serviço:** O Desenvolvedor poderá descontinuar o Aplicativo ou encerrar o Serviço mediante aviso prévio razoável (buscando-se ao menos 30 dias de antecedência quando operacionalmente viável), publicado no Aplicativo, na ficha da Google Play Store ou enviado ao contato cadastrado. Nessa hipótese, assinantes ativos com ciclos futuros pagos ou titulares de pacotes de mensagens não consumidos poderão requerer reembolso proporcional segundo as regras operacionais e de suporte do Google Play Billing.
 
 ---
 
 ## 11. LEGISLAÇÃO APLICÁVEL E FORO
 
-11.1. **Legislação Aplicável:** Estes Termos são regidos pelas leis de **[JURISDIÇÃO DE REFERÊNCIA — A DEFINIR PELO DESENVOLVEDOR]**, sem prejuízo de quaisquer direitos que a legislação de proteção ao consumidor do seu país de residência lhe assegure de forma cogente, e dos quais você não possa abrir mão por contrato.
+**11.1. Legislação Aplicável:** Estes Termos são regidos e interpretados de acordo com as **leis da República Federativa do Brasil**, sem prejuízo da aplicação das normas imperativas de proteção ao consumidor e de proteção de dados pessoais vigentes no país de residência habitual do Usuário das quais este não possa dispor contratualmente.
 
-11.2. **Foro:** Eventuais disputas serão, sempre que possível, resolvidas de forma amigável. Na ausência de acordo, e observados os direitos de foro que a legislação de consumo aplicável ao Usuário assegure de forma cogente (como o direito de litigar no foro do seu próprio domicílio, comum em relações de consumo em diversos países), fica eleito o foro de **[CIDADE/PAÍS — A DEFINIR PELO DESENVOLVEDOR]** para dirimir dúvidas, controvérsias ou litígios decorrentes destes Termos.
-
-> *Nota de conformidade: os colchetes acima não são só um detalhe de redação — enquanto não forem preenchidos, esta cláusula não produz nenhum efeito prático. Defina a jurisdição de referência (tipicamente o país de domicílio do desenvolvedor) antes da publicação. Isso não elimina, na prática, a aplicação de leis de consumo/proteção de dados mandatórias do país de cada usuário; serve para dar previsibilidade quanto à lei "padrão" nos demais aspectos do contrato.*
+**11.2. Resolução Amigável e Foro:** As partes buscarão resolver amigavelmente eventuais controvérsias por meio do canal oficial de suporte antes de acionar vias judiciais. Não havendo composição, fica eleito o foro da **Comarca de Carmo do Rio Claro, Estado de Minas Gerais, Brasil**, com renúncia a qualquer outro, **ressalvado expressamente o direito do Usuário enquadrado como consumidor de litigar no foro de seu próprio domicílio quando assegurado por lei cogente aplicável**.
 
 ---
 
 ## 12. DISPOSIÇÕES GERAIS
 
-12.1. **Acordo Integral:** Estes Termos, em conjunto com a Política de Privacidade, constituem o acordo integral entre o Usuário e o Lumio AI quanto ao seu objeto, substituindo quaisquer entendimentos, negociações ou acordos anteriores sobre a mesma matéria.
+**12.1. Acordo Integral:** Estes Termos e a Política de Privacidade constituem o acordo integral entre o Usuário e o Desenvolvedor relativamente ao Lumio AI, substituindo quaisquer entendimentos anteriores sobre o mesmo objeto.
 
-12.2. **Independência das Cláusulas:** Caso qualquer disposição destes Termos seja considerada nula, inválida ou inexequível por autoridade competente, essa disposição será interpretada de modo a refletir, na maior medida possível, a intenção original das partes, e as demais disposições permanecerão em pleno vigor e efeito.
+**12.2. Independência das Cláusulas (*Severability*):** Se qualquer disposição destes Termos for considerada inválida, nula ou inexequível por autoridade competente, tal disposição será reduzida ou interpretada nos limites máximos permitidos por lei, permanecendo todas as demais cláusulas em pleno vigor e efeito.
 
-12.3. **Ausência de Renúncia:** A eventual tolerância do Lumio AI quanto ao descumprimento de qualquer disposição destes Termos não será interpretada como renúncia ao direito de exigir o cumprimento dessa ou de qualquer outra disposição no futuro.
+**12.3. Ausência de Renúncia:** A tolerância ou o atraso no exercício de qualquer direito previsto nestes Termos não constituirá novação nem renúncia ao direito de exigir seu estrito cumprimento a qualquer tempo.
 
-12.4. **Cessão:** O Usuário não pode ceder, transferir ou sublicenciar seus direitos ou obrigações decorrentes destes Termos sem o consentimento prévio do Lumio AI. O Lumio AI pode ceder ou transferir estes Termos, no todo ou em parte — inclusive em decorrência de reorganização, formalização como pessoa jurídica, venda de ativos ou operação similar — mediante aviso razoável ao Usuário, sem redução dos direitos que lhe são garantidos por estes Termos.
+**12.4. Cessão e Migração para Pessoa Jurídica:** O Usuário não poderá ceder ou transferir seus direitos ou obrigações sob estes Termos sem prévia autorização escrita. O Desenvolvedor poderá ceder ou transferir este contrato e a operação do Lumio AI, no todo ou em parte — inclusive em razão de **futura constituição de pessoa jurídica pelo Desenvolvedor**, reorganização societária, transferência de titularidade na loja de aplicativos ou venda de ativos — mediante aviso razoável no Aplicativo ou na loja, preservadas as garantias aplicáveis ao Usuário.
 
-12.5. **Eventos Fora de Controle Razoável (Força Maior):** O Lumio AI não será responsabilizado por atrasos ou falhas no cumprimento destes Termos decorrentes de eventos fora de seu controle razoável, incluindo, sem limitação, falhas de infraestrutura de internet ou de provedores terceirizados, desastres naturais, atos governamentais ou outras circunstâncias imprevisíveis ou inevitáveis.
+**12.5. Caso Fortuito e Força Maior:** O Desenvolvedor não responderá por atrasos, falhas ou interrupções resultantes de eventos fora de seu controle razoável, tais como quedas globais de redes ou provedores de nuvem/IA, desastres naturais, atos governamentais, falhas de energia, greves ou incidentes críticos de infraestrutura da internet.
 
-12.6. **Ausência de Vínculo:** Nada nestes Termos cria vínculo empregatício, societário, de representação ou de parceria entre o Usuário e o Lumio AI.
+**12.6. Ausência de Vínculo:** Estes Termos não estabelecem relação de emprego, sociedade, mandato, representação comercial ou parceria entre o Usuário e o Desenvolvedor.
 
 ---
 
 ## 13. CONTATO E SUPORTE
 
-Caso você tenha dúvidas, sugestões, solicitações referentes a estes Termos, ou deseje exercer os direitos previstos na Cláusula 8.4, entre em contato conosco através do e-mail de suporte oficial cadastrado na ficha da loja no Google Play Console:
+Para dúvidas, comunicações contratuais, solicitações relacionadas a compras/assinaturas ou notificações envolvendo menores de idade e segurança:
 
-* **E-mail de Suporte:** `suporte.lumioai@gmail.com` *(ou o e-mail cadastrado pelo projeto no Play Console)*
+* **Titular / Desenvolvedor:** Leandro Venturini Azevedo (nome de publicação particular: **Omniq** — desenvolvedor independente, pessoa física)
+* **Domicílio de referência:** Carmo do Rio Claro – MG, Brasil
+* **E-mail oficial de suporte:** `suporte.lumioai@gmail.com`
